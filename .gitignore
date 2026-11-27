@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Kaggle dataset 
+data/*.csv
+!data/sample.csv
